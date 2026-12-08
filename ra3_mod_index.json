@@ -1,19 +1,26 @@
 {
-  "update_time":"2026-09-23",
-  "mods":[
+  "schema": 1,
+  "updated_at": "2026-12-08 20:38:59",
+  "mods": [
     {
-      "id":"hypercube_0784",
-      "name":"幻次元战争 0.784",
-      "version":"0.784",
-      "description":"幻次元战争 旧版本（zip）",
-      "download_url":"https://github.com/LevaSteel/RA3MODS/releases/download/ra3/0.784.zip"
+      "id": "幻次元战争",
+      "name": "幻次元战争0.811",
+      "version": "0.811",
+      "folder": "幻次元战争_0.811",
+      "url": "",
+      "size": 955352643,
+      "sha256": "5ba324ceba37983688f95ea0ee4aba8f03845760b6e7f101e82a091fb8c21de7",
+      "notes": ""
     },
     {
-      "id":"hypercube_0800",
-      "name":"幻次元战争 0.800",
-      "version":"0.800",
-      "description":"幻次元战争 新版本（zip）",
-      "download_url":"https://gh-proxy.com/https://github.com/LevaSteel/RA3MODS/releases/download/v0.800/HCW0.800.zip"
+      "id": "cymod",
+      "name": "幻次元战争0.810",
+      "version": "0.810",
+      "folder": "cymod",
+      "url": "",
+      "size": 938629883,
+      "sha256": "f2e7384ce2cfa9e75f59ada3254e437f6c24de173d911d8eb6f9c55adc9a56bb",
+      "notes": ""
     }
   ]
 }
