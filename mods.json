@@ -2,6 +2,26 @@
   "schema": 1,
   "updated_at": "2026-12-08 22:00:00",
   "mods": [
+     {
+      "id": "幻次元战争",
+      "name": "幻次元战争0.816",
+      "version": "0.816",
+      "folder": "幻次元战争_0.816",
+      "url": "https://github.com/LevaSteel/RA3MODS/releases/download/%E5%B9%BB%E6%AC%A1%E5%85%83%E6%88%98%E4%BA%890.816/0.816.zip",
+      "size": 1201603735,
+      "sha256": "265bbb7b4f3ded98474b907f08f209c9151b2c1e2c4f9d0d49e184d0c8c84177",
+      "notes": ""
+    },
+     {
+      "id": "幻次元战争",
+      "name": "幻次元战争0.815",
+      "version": "0.815",
+      "folder": "幻次元战争_0.815",
+      "url": "https://github.com/LevaSteel/RA3MODS/releases/download/%E5%B9%BB%E6%AC%A1%E5%85%83%E6%88%98%E4%BA%890.815/0.816.zip",
+      "size": 1265378952,
+      "sha256": "3c3be10b986da5121f05dcc07a204e17498cef086f7ee194e90ef7380937cca0",
+      "notes": ""
+    },
     {
       "id": "幻次元战争",
       "name": "幻次元战争0.811",
